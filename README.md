@@ -10,6 +10,7 @@ React Native (Expo) work for C346, RP.
 - L09-Ex1, L09-Ex2: Week 5 Lesson 09 FlatList / SectionList exercises
 - L10-Ex3-Pokemon: Week 5 Lesson 10 Pokemon Cards list app (graded)
 - L10-Ex4-HawkerFood: Week 5 Lesson 10 own-topic list app, Singapore hawker food (graded)
+- W06-Submission-HawkerFood: Week 6 submission, hawker food app with Add / Edit / Delete using React Navigation
 
 Each folder is its own app. Run `npm install` then `npx expo start` inside it.
 
